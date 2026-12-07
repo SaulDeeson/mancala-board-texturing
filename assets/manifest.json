@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "lighting": "Board and balanced stake: symmetric overhead. Classic stake: earlier side bevel.",
+  "blendMode": "Normal",
+  "layerOpacity": 255,
+  "overlayAlpha": "Intentional partial alpha in lighting only; clip silhouettes retain binary alpha.",
+  "defaultWood": "04-oak",
+  "kits": [
+    {
+      "id": "board",
+      "name": "Bare board",
+      "size": [
+        688,
+        224
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 90,
+      "offset": [
+        -17,
+        -31
+      ],
+      "aseprite": "aseprite/board-template.aseprite",
+      "mask": "assets/board/wood-clip.png",
+      "fixed": "assets/board/fixed-base.png",
+      "shadows": "assets/board/shadows.png",
+      "highlights": "assets/board/highlights.png",
+      "warmth": "assets/board/warm-transition.png"
+    },
+    {
+      "id": "board-assembled",
+      "name": "Board with pits and stores",
+      "size": [
+        688,
+        224
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "rotation": 90,
+      "offset": [
+        -17,
+        -31
+      ],
+      "aseprite": "aseprite/board-assembled-template.aseprite",
+      "mask": "assets/board-assembled/wood-clip.png",
+      "fixed": "assets/board-assembled/fixed-base.png",
+      "shadows": "assets/board-assembled/shadows.png",
+      "highlights": "assets/board-assembled/highlights.png",
+      "warmth": "assets/board-assembled/warm-transition.png"
+    },
+    {
+      "id": "stake",
+      "name": "Stake - balanced overhead",
+      "size": [
+        16,
+        48
+      ],
+      "origin": [
+        8,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        -16,
+        -8
+      ],
+      "aseprite": "aseprite/stake-template.aseprite",
+      "mask": "assets/stake/wood-clip.png",
+      "fixed": "assets/stake/fixed-base.png",
+      "shadows": "assets/stake/shadows.png",
+      "highlights": "assets/stake/highlights.png",
+      "warmth": "assets/stake/warm-transition.png"
+    },
+    {
+      "id": "stake-classic",
+      "name": "Stake - earlier side bevel",
+      "size": [
+        16,
+        48
+      ],
+      "origin": [
+        8,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        -16,
+        -8
+      ],
+      "aseprite": "aseprite/stake-classic-template.aseprite",
+      "mask": "assets/stake-classic/wood-clip.png",
+      "fixed": "assets/stake-classic/fixed-base.png",
+      "shadows": "assets/stake-classic/shadows.png",
+      "highlights": "assets/stake-classic/highlights.png",
+      "warmth": "assets/stake-classic/warm-transition.png"
+    },
+    {
+      "id": "pit",
+      "name": "Pit rim",
+      "size": [
+        64,
+        64
+      ],
+      "origin": [
+        32,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        -1,
+        -63
+      ],
+      "aseprite": "aseprite/pit-template.aseprite",
+      "mask": "assets/pit/wood-clip.png",
+      "fixed": "assets/pit/fixed-base.png",
+      "shadows": "assets/pit/shadows.png",
+      "highlights": "assets/pit/highlights.png",
+      "warmth": "assets/pit/warm-transition.png"
+    },
+    {
+      "id": "store",
+      "name": "Store rim",
+      "size": [
+        64,
+        160
+      ],
+      "origin": [
+        32,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        -49,
+        -63
+      ],
+      "aseprite": "aseprite/store-template.aseprite",
+      "mask": "assets/store/wood-clip.png",
+      "fixed": "assets/store/fixed-base.png",
+      "shadows": "assets/store/shadows.png",
+      "highlights": "assets/store/highlights.png",
+      "warmth": "assets/store/warm-transition.png"
+    }
+  ],
+  "woods": [
+    {
+      "id": "01-balsa",
+      "name": "Balsa",
+      "palette": [
+        "#8e795b",
+        "#ad9874",
+        "#c0ad89",
+        "#cfbe9d",
+        "#ddd0b3",
+        "#e7ddc5",
+        "#efe7d3",
+        "#f5efdf",
+        "#faf6e9",
+        "#fffbee"
+      ],
+      "texture": "assets/textures/01-balsa.png"
+    },
+    {
+      "id": "02-pine",
+      "name": "Pine",
+      "palette": [
+        "#634022",
+        "#83562a",
+        "#a16e34",
+        "#b98744",
+        "#c99d59",
+        "#dab36e",
+        "#e7c482",
+        "#efd497",
+        "#f5e1b0",
+        "#fbedca"
+      ],
+      "texture": "assets/textures/02-pine.png"
+    },
+    {
+      "id": "03-walnut",
+      "name": "Walnut",
+      "palette": [
+        "#231916",
+        "#31201b",
+        "#432b21",
+        "#563728",
+        "#67432e",
+        "#7c5237",
+        "#916446",
+        "#a77957",
+        "#ba906c",
+        "#c9a983"
+      ],
+      "texture": "assets/textures/03-walnut.png"
+    },
+    {
+      "id": "04-oak",
+      "name": "Oak",
+      "palette": [
+        "#574124",
+        "#71502c",
+        "#8d6438",
+        "#a77c49",
+        "#bd945c",
+        "#cba66e",
+        "#d7b783",
+        "#e0c596",
+        "#ebd6ac",
+        "#f3e5c4"
+      ],
+      "texture": "assets/textures/04-oak.png"
+    },
+    {
+      "id": "05-padauk",
+      "name": "Padauk",
+      "palette": [
+        "#4c211b",
+        "#6c2b21",
+        "#8d3525",
+        "#ae442a",
+        "#c5532e",
+        "#d86537",
+        "#e57843",
+        "#ed8c56",
+        "#f5a46d",
+        "#f8bd8c"
+      ],
+      "texture": "assets/textures/05-padauk.png"
+    },
+    {
+      "id": "06-zebrawood",
+      "name": "Zebrawood",
+      "palette": [
+        "#2b211b",
+        "#403023",
+        "#59402a",
+        "#765535",
+        "#987342",
+        "#b08c54",
+        "#c5a36b",
+        "#d8bc85",
+        "#e8d2a3",
+        "#f6e5c3"
+      ],
+      "texture": "assets/textures/06-zebrawood.png"
+    },
+    {
+      "id": "07-purpleheart",
+      "name": "Purpleheart",
+      "palette": [
+        "#26182c",
+        "#3a2342",
+        "#4d2d58",
+        "#60356f",
+        "#754181",
+        "#8b5096",
+        "#9d64aa",
+        "#af7bb8",
+        "#c296ca",
+        "#d4b6d9"
+      ],
+      "texture": "assets/textures/07-purpleheart.png"
+    },
+    {
+      "id": "08-bloodwood",
+      "name": "Bloodwood",
+      "palette": [
+        "#2d151b",
+        "#461b24",
+        "#61212b",
+        "#7b2630",
+        "#922e36",
+        "#a93c41",
+        "#bc4b4d",
+        "#cb6260",
+        "#d78074",
+        "#dfa38b"
+      ],
+      "texture": "assets/textures/08-bloodwood.png"
+    },
+    {
+      "id": "09-ebony",
+      "name": "Ebony",
+      "palette": [
+        "#090b0f",
+        "#101115",
+        "#17171a",
+        "#1d1c1e",
+        "#242123",
+        "#2d2728",
+        "#362e2f",
+        "#453b3b",
+        "#5b4e4b",
+        "#796a5f"
+      ],
+      "texture": "assets/textures/09-ebony.png"
+    },
+    {
+      "id": "10-lignum-vitae",
+      "name": "Lignum Vitae",
+      "palette": [
+        "#141c15",
+        "#223020",
+        "#35402a",
+        "#485236",
+        "#5c6340",
+        "#72754b",
+        "#88885a",
+        "#a19d70",
+        "#bab48b",
+        "#d0caab"
+      ],
+      "texture": "assets/textures/10-lignum-vitae.png"
+    }
+  ]
+}
